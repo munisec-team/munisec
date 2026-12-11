@@ -8,5 +8,5 @@ Este directorio contiene los scripts y herramientas de automatización desarroll
 ## Estructura
 
 - /forensics/: Scripts de Bash y PowerShell utilizados para la adquisición automatizada de datos volátiles y volcados de memoria (RAM).
-- /backup/: Scripts de mantenimiento, destacando ackupJSBACH.sh para la preservación de configuraciones críticas (iptables, routing).
+- /backup/: Scripts de mantenimiento, destacando backupJSBACH.sh para la preservación de configuraciones críticas (iptables, routing).
 - /telegram-bot/: Código fuente del bot de Python utilizado para lanzar notificaciones *Push* desde Wazuh y monitorizar el estado de la DMZ (health checks).
